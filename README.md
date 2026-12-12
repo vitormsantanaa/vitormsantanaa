@@ -16,7 +16,7 @@
 
 Concluí o curso Técnico em **Informática para Internet**, integrado ao Ensino Médio, pelo **Instituto Federal Catarinense (IFC) — Campus Araquari**, em dezembro de 2026.
 
-Tenho interesse no desenvolvimento de software, especialmente na construção de aplicações web, arquitetura Back-end, desenvolvimento de APIs REST e integração entre Front-end e Back-end.
+Tenho interesse no desenvolvimento de software, especialmente na construção de aplicações web, desenvolvimento Back-end, APIs REST e integração entre Front-end e Back-end.
 
 Trabalho principalmente com **Python, Django, Django REST Framework, JavaScript e Vue.js**, buscando aprimorar minhas habilidades por meio de projetos práticos, colaboração e aprendizado contínuo.
 
@@ -37,19 +37,25 @@ Git · GitHub · GitHub Projects · VS Code · Postman
 
 ### Projetos em destaque
 
-**OPES — Sistema de Gestão Financeira**
+**[Momentum — Hackathon 2026](https://github.com/Hackaton-2026-IFC/Backend-Hackathon)** · **[Front-end](https://github.com/Hackaton-2026-IFC/Frontend-Hackathon)**
 
-Aplicação web voltada à organização e ao controle financeiro, com funcionalidades de autenticação, acompanhamento de metas e gerenciamento de informações financeiras.
-
-Tecnologias: Python · Django REST Framework · Vue.js · SimpleJWT
-
-**Momentum — Hackathon 2026**
-
-Projeto colaborativo de gestão de projetos e tarefas, desenvolvido durante o Hackathon 2026. Atuei no desenvolvimento Back-end, colaborando na construção e integração das funcionalidades da aplicação.
+Plataforma colaborativa de gerenciamento de projetos e tarefas, desenvolvida durante o Hackathon 2026 do IFC — Campus Araquari. Atuei no desenvolvimento Back-end, trabalhando na construção de APIs e funcionalidades para projetos, tarefas, dependências, microtarefas e dashboards.
 
 O projeto conquistou o **3º lugar no hackathon**.
 
-Tecnologias: Python · APIs · Integrações
+Tecnologias: Python · Django REST Framework · SimpleJWT · Vue.js · Pinia · Axios · PWA
+
+**[OPES — Sistema de Gestão Financeira](https://github.com/TCC-OPES/backend-opes)** · **[Front-end](https://github.com/TCC-OPES/frontend-opes)** · **[Aplicação](https://opes.class.fabricadesoftware.ifc.edu.br/)**
+
+Sistema web de controle financeiro pessoal e familiar, desenvolvido como projeto acadêmico. A aplicação reúne funcionalidades de organização financeira, gerenciamento de receitas e despesas, cartões e acompanhamento de metas.
+
+Tecnologias: Python · Django REST Framework · SimpleJWT · Vue.js
+
+**[Sistema de Gestão de Lavação — Front-end](https://github.com/Lavacao-do-Barba/frontend-lavacao)**
+
+Aplicação web para apoiar o gerenciamento de uma lavação de veículos, com funcionalidades de gestão de clientes, veículos, funcionários, tabela de preços e registros de lavagem. Atuação no desenvolvimento da interface e integração com a API.
+
+Tecnologias: Vue.js · JavaScript · APIs REST
 
 ---
 
