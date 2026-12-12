@@ -1,7 +1,7 @@
-<h1 align="center">Olá, eu sou o Vitor! 👋</h1>
+# Olá, eu sou o Vitor! 👋
 
 <p align="center">
-  Desenvolvedor Full Stack em formação · Foco em Back-end
+  <strong>Desenvolvedor Full Stack | Foco em Back-end</strong>
 </p>
 
 <p align="center">
@@ -14,15 +14,16 @@
 
 ### Sobre mim
 
-Sou estudante do **Técnico em Informática para Internet** no **Instituto Federal Catarinense (IFC) — Campus Araquari**.
+Concluí o curso Técnico em **Informática para Internet**, integrado ao Ensino Médio, pelo **Instituto Federal Catarinense (IFC) — Campus Araquari**, em dezembro de 2026.
 
-Gosto de construir aplicações web de ponta a ponta, com atenção especial à **arquitetura de back-end, desenvolvimento de APIs REST e integração com o front-end**. No dia a dia, trabalho principalmente com **Python, Django REST Framework, JavaScript e Vue.js**.
+Tenho interesse no desenvolvimento de software, especialmente na construção de aplicações web, arquitetura Back-end, desenvolvimento de APIs REST e integração entre Front-end e Back-end.
 
+Trabalho principalmente com **Python, Django, Django REST Framework, JavaScript e Vue.js**, buscando aprimorar minhas habilidades por meio de projetos práticos, colaboração e aprendizado contínuo.
 
-### Tecnologias que utilizo
+### Tecnologias
 
 <p>
-  <img src="https://skillicons.dev/icons?i=python,django,js,vue,html,css,git,github,vscode" alt="Logos das tecnologias: Python, Django, JavaScript, Vue.js, HTML, CSS, Git, GitHub e VS Code" />
+  <img src="https://skillicons.dev/icons?i=python,django,js,vue,html,css,git,github,vscode" alt="Python, Django, JavaScript, Vue.js, HTML, CSS, Git, GitHub e VS Code" />
 </p>
 
 **Back-end**  
@@ -36,16 +37,25 @@ Git · GitHub · GitHub Projects · VS Code · Postman
 
 ### Projetos em destaque
 
-**OPES — Controle financeiro**  
-Aplicação web de organização financeira, com autenticação, acompanhamento de metas e integração entre Vue.js e Django REST Framework.
+**OPES — Sistema de Gestão Financeira**
 
-**Momentum — Hackathon 2026**  
-Projeto colaborativo de gestão de projetos e tarefas, com funcionalidades como organização de atividades, dependências, mural de ideias e integrações. **3º lugar no hackathon.**
+Aplicação web voltada à organização e ao controle financeiro, com funcionalidades de autenticação, acompanhamento de metas e gerenciamento de informações financeiras.
+
+Tecnologias: Python · Django REST Framework · Vue.js · SimpleJWT
+
+**Momentum — Hackathon 2026**
+
+Projeto colaborativo de gestão de projetos e tarefas, desenvolvido durante o Hackathon 2026. Atuei no desenvolvimento Back-end, colaborando na construção e integração das funcionalidades da aplicação.
+
+O projeto conquistou o **3º lugar no hackathon**.
+
+Tecnologias: Python · APIs · Integrações
+
+---
 
 ### GitHub
 
 <p align="center">
   <img height="155" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=vitormsantanaa&theme=github_dark" alt="Resumo da atividade no GitHub" />
-  <img height="155" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=vitormsantanaa&theme=github_dark" alt="Linguagens nos repositórios" />
+  <img height="155" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=vitormsantanaa&theme=github_dark" alt="Linguagens utilizadas nos repositórios" />
 </p>
-
